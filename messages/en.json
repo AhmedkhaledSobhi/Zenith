@@ -1,0 +1,51 @@
+{
+  "navbar": {
+    "HOME": "Home",
+    "ABOUT US": "About Us",
+    "What we do": "What We Do",
+    "Technical expertise": "Technical Expertise",
+    "Blog": "Blog",
+    "Contact_Us": "Contact Us"
+  },
+  "form": {
+    "FirstName": "First Name",
+    "LastName": "Last Name",
+    "Email": "Email",
+    "Message": "Message",
+    "Submit": "Submit",
+    "MessageSentSuccessfully": "Message sent successfully!"
+  },
+  "about": {
+    "aboutZenith": "About Zenith"
+  },
+  "leaveReply": {
+    "LeaveReply": "Leave a Reply",
+    "submitComment": "Submit Comment",
+    "Comment": "Comment *",
+    "WebSite": "WebSite",
+    "Email": "Email *",
+    "Name": "Name *"
+  },
+  "leader": {
+    "LEADERSHIP_TEAM": "LEADERSHIP TEAM"
+  },
+  "contactform": {
+    "FirstNameRequired": "First Name is required.",
+    "EmailRequired": "Email is required.",
+    "EmailInvalid": "Invalid email address.",
+    "MessageRequired": "Message is required.",
+    "CommentRequired": "Comment is required.",
+    "NameRequired": "Name is required.",
+    "Message_sent_successfully": "Message sent successfully!"
+  },
+  "Inqure_Now": "Inqure Now",
+  "Read_More": "Read More",
+  "Explore_More": "Explore More",
+  "Show_less": "Show less",
+  "Get_in_touch": "Get in touch",
+  "Like": "Like",
+  "Comments": "Comments:",
+  "No_Comments_found": "No Comments found.",
+  "No_post_found": "No post found.",
+  "No_related_topics_found": "No related topics found."
+}

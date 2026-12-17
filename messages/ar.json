@@ -1,0 +1,51 @@
+{
+  "navbar": {
+    "HOME": "الرئيسية",
+    "ABOUT US": "من نحن",
+    "What we do": "ماذا نفعل",
+    "Technical expertise": "الخبرة التقنية",
+    "Blog": "مدونة",
+    "Contact_Us": "اتصل بنا"
+  },
+  "form": {
+    "FirstName": "الاسم الأول",
+    "LastName": "الاسم الأخير",
+    "Email": "البريد الإلكتروني",
+    "Message": "الرسالة",
+    "Submit": "إرسال",
+    "MessageSentSuccessfully": "تم إرسال الرسالة بنجاح!"
+  },
+  "about": {
+    "aboutZenith": "نبذة عن Zenith"
+  },
+  "leaveReply": {
+    "LeaveReply": "اترك ردًا",
+    "submitComment": "أرسل تعليق",
+    "Comment": "تعليق *",
+    "WebSite": "الموقع الالكتروني",
+    "Email": "البريد الإلكتروني *",
+    "Name": "الاسم *"
+  },
+  "leader": {
+    "LEADERSHIP_TEAM": "فريق القيادة"
+  },
+  "contactform": {
+    "FirstNameRequired": "الاسم الأول مطلوب.",
+    "EmailRequired": "البريد الإلكتروني مطلوب.",
+    "EmailInvalid": "عنوان البريد الإلكتروني غير صالح.",
+    "MessageRequired": "الرسالة مطلوبة.",
+    "CommentRequired": "التعليق مطلوب.",
+    "NameRequired": "الاسم مطلوب.",
+    "Message_sent_successfully": "تم إرسال الرسالة بنجاح!"
+  },
+  "Inqure_Now": "استفسر الآن",
+  "Read_More": "اقرأ المزيد",
+  "Explore_More": "استكشف المزيد",
+  "Show_less": "عرض أقل",
+  "Get_in_touch": "تواصل معنا",
+  "Like": "أعجبني",
+  "Comments": "تعلقات:",
+  "No_Comments_found": "لايوجد تعليقات",
+  "No_post_found": "لايوجد بوستات.",
+  "No_related_topics_found": "لايوجد مواضيع."
+}
